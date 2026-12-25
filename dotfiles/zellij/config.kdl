@@ -1,0 +1,10 @@
+// Nix provides the selected theme in the native theme directory.
+theme "current"
+
+// The Zellij terminal window (zellij terminal) inherits the Zellij
+// theme's colors (foreground/background + terminal_colors).
+terminal {
+  font "FiraCode Nerd Font Mono"
+  font_size 16
+  padding 8
+}

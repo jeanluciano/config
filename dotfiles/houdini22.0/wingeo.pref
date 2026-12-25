@@ -1,0 +1,5 @@
+ui.h.val := 1891;
+ui.maximized := 1;
+ui.w.val := 1473;
+ui.x.val := 0;
+ui.y.val := 29;

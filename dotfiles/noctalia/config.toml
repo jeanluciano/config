@@ -1,0 +1,169 @@
+[accessibility]
+ui_scale = 1.1
+
+[bar.default]
+background_opacity = 0.79
+border_width = 0.5
+center = ["taskbar"]
+end = ["tray", "clipboard", "bluetooth", "network", "volume", "battery", "session"]
+font_family = "FiraCode Nerd Font Light"
+font_scale = 0.99
+margin_ends = 0
+position = "left"
+scale = 1.45
+start = ["clock", "launcher", "notifications", "workspaces"]
+thickness = 48
+widget_spacing = 10
+
+[control_center]
+sidebar = "full"
+sidebar_section = "none"
+
+[desktop_widgets]
+schema_version = 2
+widget_order = []
+
+[desktop_widgets.grid]
+cell_size = 16
+major_interval = 4
+visible = true
+
+[desktop_widgets.widget]
+
+[hooks]
+logging_out = "llm unload --quiet"
+session_locked = "llm unload --if-idle --quiet"
+shutting_down = "llm unload --quiet"
+
+[hot_corners]
+delay_ms = 100
+enabled = true
+
+[hot_corners.bottom_left]
+action = "control_center"
+
+[hot_corners.top_left]
+action = "launcher"
+
+[idle]
+behavior_order = ["lock", "screen-off", "lock-and-suspend"]
+pre_action_fade_seconds = 2.0
+
+[idle.behavior.lock]
+action = "lock"
+enabled = true
+timeout = 600.0
+
+[idle.behavior.lock-and-suspend]
+action = "lock_and_suspend"
+enabled = true
+timeout = 1200.0
+
+[idle.behavior.screen-off]
+action = "screen_off"
+enabled = true
+locked_timeout = 60.0
+timeout = 660.0
+
+[location]
+auto_locate = true
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = ["lockscreen-login-box@eDP-1"]
+
+[lockscreen_widgets.grid]
+cell_size = 16
+major_interval = 4
+visible = true
+
+[lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+box_height = 196.0
+box_width = 810.0
+cx = 878.0
+cy = 915.0
+output = "eDP-1"
+placement_height = 1097.0
+placement_width = 1755.0
+rotation = 0.0
+type = "login_box"
+
+[lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+background_color = "surface_container"
+background_opacity = 0.88
+background_radius = 12.0
+center_password_text = false
+input_opacity = 1.0
+input_radius = 6.0
+layout = "regular"
+show_caps_lock = true
+show_keyboard_layout = true
+show_login_button = true
+show_media = true
+show_media_controls = true
+show_password_reveal = true
+show_session_buttons = true
+show_unlock_hint = true
+show_weather = true
+
+[nightlight]
+enabled = true
+
+[shell]
+font_family = "FiraCode Nerd Font Mono"
+launch_apps_as_systemd_services = true
+polkit_agent = true
+settings_window_translucent = true
+telemetry_enabled = true
+
+[shell.launcher]
+colorize_icons = true
+pinned = ["thunderbird"]
+show_app_origin_indicator = false
+
+[shell.panel]
+control_center_placement = "floating"
+control_center_position = "bottom_left"
+open_near_click_control_center = true
+transparency_mode = "glass"
+
+[shell.window_switcher]
+show_caption = false
+
+[theme]
+source = "custom"
+custom_palette = "Current"
+
+[wallpaper]
+directory = "~/Downloads"
+
+[wallpaper.default]
+path = "~/Downloads/1282206.jpg"
+
+[widget.battery]
+display_mode = "graphic"
+show_label = false
+
+[widget.clock]
+color = "hover"
+font_family = "FiraCode Nerd Font SemBd"
+font_weight = 600
+scale = 1.15
+
+[widget.network]
+capsule = false
+show_label = false
+
+[widget.session]
+enabled = false
+
+[widget.taskbar]
+icon_scale = 1.15
+pinned = ["firefox", "thunderbird"]
+prefer_symbolic_icons = true
+
+[widget.tray]
+glyph_position = "after"
+icon_type = "desktop"
+peek = true

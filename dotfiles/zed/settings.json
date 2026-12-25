@@ -1,0 +1,63 @@
+{
+  "ui_font_family": "FiraCode Nerd Font",
+  "ui_font_size": 16,
+  "buffer_font_family": "FiraCode Nerd Font Mono",
+  "buffer_font_size": 15,
+  "theme": {
+    "light": "Base16 Rosé Pine",
+    "dark": "Base16 Rosé Pine"
+  },
+  "icon_theme": "Catppuccin Mocha",
+  "project_panel": {
+    "dock": "left"
+  },
+  "auto_install_extensions": {
+    "base16": true,
+    "catppuccin-icons": true,
+    "dockerfile": true,
+    "nix": true,
+    "toml": true
+  },
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false
+  },
+  "lsp": {
+    "nixd": {
+      "formatting": {
+        "command": ["nixfmt"]
+      }
+    }
+  },
+  "agent": {
+    "default_profile": "ask",
+    "default_model": {
+      "provider": "local_llama",
+      "model": "local-default"
+    }
+  },
+  "macos": {
+    "language_models": {
+      "openai_compatible": {
+        "local_llama": {
+          "api_url": "http://127.0.0.1:8080/v1",
+          "available_models": [
+            { "name": "local-default", "display_name": "Local Default (Basalt)", "max_tokens": 131072 }
+          ]
+        },
+        "desktop_llama": {
+          "api_url": "http://desktop:8080/v1",
+          "available_models": [
+            { "name": "local-default", "display_name": "Local Default (Basalt)", "max_tokens": 131072 }
+          ]
+        },
+        "tunnel_llama": {
+          "api_url": "http://127.0.0.1:8081/v1",
+          "available_models": [
+            { "name": "local-default", "display_name": "Local Default (Basalt)", "max_tokens": 131072 }
+          ]
+        }
+      }
+    }
+  }
+}

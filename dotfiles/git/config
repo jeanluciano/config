@@ -1,0 +1,23 @@
+[user]
+  name = jeanluciano
+  email = 26051589+jeanluciano@users.noreply.github.com
+[init]
+  defaultBranch = main
+[core]
+  editor = nvim
+  autocrlf = input
+[pull]
+  rebase = true
+[rebase]
+  autoStash = true
+[filter "lfs"]
+  clean = git-lfs clean -- %f
+  smudge = git-lfs smudge -- %f
+  process = git-lfs filter-process
+  required = true
+[credential "https://github.com"]
+  helper =
+  helper = !gh auth git-credential
+[credential "https://gist.github.com"]
+  helper =
+  helper = !gh auth git-credential

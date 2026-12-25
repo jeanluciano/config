@@ -1,0 +1,17 @@
+houdini-*.tar.gz
+result
+result-*
+*.log
+*.swp
+*.swo
+.env
+.env.*
+
+# Houdini records recent project names and paths.
+dotfiles/houdini*/**/*.history
+dotfiles/houdini*/houdini.env
+
+# Houdini generated caches
+dotfiles/houdini*/**/*.cache
+dotfiles/houdini*/**/*.cache.*
+dotfiles/houdini*/config/Help/cache/
